@@ -6,40 +6,41 @@ Welcome to the gedis wiki!
 * Standalone server support
 
 # Command to support for first version
-## APPEND
+## Common command
+### APPEND
 Append a value to a key
-## COMMAND
+### COMMAND
 Get array of gedis command details
-## BDSIZE
-Return the number of keys in the selected database
-## DEL
+### DEL
 Deleta a key
-## ECHO
+### ECHO
 Echo the given string
-## EXISTS
+### EXISTS
 Determine if a key exists
-## EXPIRE
+### EXPIRE
 Set a key's time to live in seconds
-## EXPIREAT
+### EXPIREAT
 Set the expiration for a key as a UNIX timestamp
-## GET
+### GET
 Get the value of a key
-## HDEL
+## Hash table
+### HDEL
 Delete one or more hash fields
-## HEXISTS
+### HEXISTS
 Determine if a hash field exists
-## HGET
+### HGET
 Get the value of a hash field
-## HSET
+### HSET
 Set the string value of a hash field
-## LPOP
+## List
+### LPOP
 Remove and get the first element in a list
-## LPUSH
+### LPUSH
 Perpend one or multiple values to a list
-## LSET
+### LSET
 Set the value of an element in a list by its index
-## RPOP
+### RPOP
 Remove and get the last element in a list
-## RPUSH
+### RPUSH
 Append one or multiple values to a list
-## 
+## Set
