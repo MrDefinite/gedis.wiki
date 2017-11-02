@@ -23,6 +23,8 @@ Set a key's time to live in seconds
 Set the expiration for a key as a UNIX timestamp
 ### GET
 Get the value of a key
+### SET
+Set the string value of a key
 ## Hash table
 ### HDEL
 Delete one or more hash fields
@@ -44,3 +46,8 @@ Remove and get the last element in a list
 ### RPUSH
 Append one or multiple values to a list
 ## Set
+### SADD
+Add one or more members to a set
+### SPOP
+Remove and return one or multiple random members from a set
+
