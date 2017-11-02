@@ -4,3 +4,5 @@ Welcome to the gedis wiki!
 * Basic data structure support
 * Command line client support
 * Standalone server support
+
+# Command to support for first version
